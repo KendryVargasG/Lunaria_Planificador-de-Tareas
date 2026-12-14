@@ -14,17 +14,20 @@
 
 <body>
 
-    <!--Navar-->
+    <!--Navbar-->
 
     <nav class="navbar navbar-expand-lg lunaria-navbar">
 
         <div class="container">
 
             <a class="navbar-brand fw-bold" href="#">
-                <img src="./IMG/Lunaria.png" alt="Lunaria Logo" height="40">
+
+                <img src="./IMG/Lunaria.png" alt="Lunaria" height="40">
+
             </a>
 
             <button class="navbar-toggler"
+
                 type="button"
                 data-bs-toggle="collapse"
                 data-bs-target="#menuLunaria">
@@ -38,52 +41,66 @@
                 <ul class="navbar-nav mx-auto">
 
                     <li class="nav-item">
+
                         <a class="nav-link active" href="#">
                             <i class="bi bi-house"></i>
                             Inicio
                         </a>
+
                     </li>
 
                     <li class="nav-item">
+
                         <a class="nav-link" href="#">
                             <i class="bi bi-card-checklist"></i>
                             Tareas
                         </a>
+
                     </li>
 
                     <li class="nav-item">
+
                         <a class="nav-link" href="#">
                             <i class="bi bi-stopwatch"></i>
                             Enfoque (POMODORO)
                         </a>
+
                     </li>
 
                     <li class="nav-item">
+
                         <a class="nav-link" href="#">
                             <i class="bi bi-music-note"></i>
                             Santuario Sonoro
                         </a>
+
                     </li>
 
                     <li class="nav-item">
+
                         <a class="nav-link" href="#">
                             <i class="bi bi-book"></i>
                             Técnicas de Estudio
                         </a>
+
                     </li>
 
                     <li class="nav-item">
+
                         <a class="nav-link" href="#">
                             <i class="bi bi-check2-square"></i>
                             Hábitos
                         </a>
+
                     </li>
 
                 </ul>
 
                 <button class="btn profile-btn rounded-pill">
+
                     <i class="bi bi-person"></i>
                     Mi espacio
+
                 </button>
 
             </div>
@@ -117,24 +134,30 @@
                     <div class="row mt-4 g-2 stats-row">
 
                         <div class="col-4">
+
                             <div class="stat-box">
                                 <h4>3</h4>
                                 <p>Tareas pendientes</p>
                             </div>
+
                         </div>
 
                         <div class="col-4">
+
                             <div class="stat-box">
                                 <h4>1</h4>
                                 <p>En progreso</p>
                             </div>
+
                         </div>
 
                         <div class="col-4">
+
                             <div class="stat-box active">
                                 <h4>5</h4>
                                 <p>Completadas</p>
                             </div>
+
                         </div>
 
                     </div>
@@ -143,9 +166,8 @@
 
                 <div class="col-lg-4 text-center">
 
-                    <img src="./IMG/Lunaria.png"
-                        alt="Lunaria"
-                        class="img-fluid mascot">
+                    <img src="./IMG/Lunaria.png"  alt="Lunaria"
+                         class="img-fluid mascot">
 
                 </div>
 
@@ -192,6 +214,7 @@
                     </p>
 
                     <div
+
                         id="alertaError"
                         class="alert alert-danger d-none"
                         role="alert">
@@ -203,16 +226,19 @@
                     <form id="formularioTarea">
 
                         <input
+
                             type="text"
                             id="NombreTarea"
                             class="form-control mb-3"
                             placeholder="¿Qué haremos hoy?">
 
                         <textarea
+
                             id="DescripcionTarea"
                             class="form-control mb-3"
                             rows="3"
                             placeholder="Añade los detalles de tu tarea">
+
                         </textarea>
 
                 <!-- Categoría -->
@@ -222,6 +248,7 @@
                 </label>
                 
                     <select
+
                         class="form-select mb-3"
                         id="CategoriaTarea"> 
                         
@@ -232,6 +259,7 @@
                         <option>Estudio</option>
                         <option>Trabajo</option>   
                         <option>Personal</option>
+
                     </select>       
 
                 <!-- Estado -->
@@ -241,6 +269,7 @@
                 </label>
 
                     <select
+
                         class="form-select mb-3"
                         id="EstadoTarea">
 
@@ -251,6 +280,7 @@
                         <option>Pendiente</option>
                         <option>En progreso</option> 
                         <option>Completada</option>
+
                     </select>        
                     
                 <!-- Prioridad -->
@@ -260,6 +290,7 @@
                 </label>
 
                     <select
+
                         class="form-select mb-3"
                         id="PrioridadTarea">
 
@@ -271,12 +302,15 @@
                         <option>Alta</option>
                         <option>Media</option>
                         <option>Baja</option>
+
                     </select>
 
                     <label class="form-label">
                         Fecha límite
                     </label>
+
                         <input 
+
                             type="date"
                             id="FechaTarea"
                             class="form-control mb-3">
@@ -288,6 +322,7 @@
                         </label>
 
                         <input
+
                             type="time"
                             class="form-control mb-3">  
                             
@@ -300,14 +335,10 @@
                             </label>
 
                             <textarea
+
                                 class="form-control"
                                 rows="3"
-                                placeholder="Ejemplo:
-                                            ☐ Leche
-                                            ☐ Huevos
-                                            ☐ Pan">
-
-                            </textarea>
+                                placeholder="Ejemplo:&#10;☐ Leche&#10;☐ Huevos&#10;☐ Pan"></textarea>
 
                         </div>    
 
@@ -362,7 +393,7 @@
                             <div class="sound-buttons">
 
                                 <button>Lluvia</button>
-                                <button>Bosque</button>
+                                <button>Naturaleza</button>
                                 <button>Olas</button>
                                 <button>Ruido rosa</button>
                                 <button>Música Clásica</button>
@@ -371,7 +402,9 @@
 
                             <div class="mt-3">
 
-                                <input type="range"
+                                <input 
+                                
+                                    type="range"
                                     class="form-range">
 
                             </div>
@@ -443,6 +476,7 @@
                         <div class="col-lg-2 text-center">
                             
                             <img
+
                                 src="IMG/consejodeldia.png"
                                 alt="Velitas con Flores"
                                 class="img-fluid">
@@ -451,14 +485,16 @@
                         </div>
 
                         <div class="col-lg-3">
+
                             <strong>
                                 Consejo del día
                             </strong>
+
                         </div>
 
                         <div class="col-lg-7">
 
-                            "Hazlo tan pequeño que sea imposible decir que no." <!-- La meta más adelante es que cambie varias veces al  día -->
+                            "Hazlo tan pequeño que sea imposible decir que no." <!-- La meta más adelante es que cambie cada  día -->
 
                         </div>
 
@@ -512,45 +548,49 @@
 
             <div class="col-md-4 mb-3">
 
-                <div class="task-card">
+                <div class="card task-card">
 
-                    <div class="d-flex justify-content-between">
+                    <div class="card-body p-0">
 
-                        <h6>
-                            Revisar propuesta
-                        </h6>
+                        <div class="d-flex justify-content-between">
 
-                        <span class="badge bg-warning text-dark">
-                            En progreso
-                        </span>
+                            <h6>
+                                Revisar propuesta
+                            </h6>
+
+                            <span class="badge bg-warning text-dark">
+                                En progreso
+                            </span>
+
+                        </div>
+
+                        <p>
+                            Leer documento y preparar comentarios.
+                        </p>
+
+                        <div class="d-flex gap-2 mb-2">
+
+                            <span class="badge bg-danger">
+                                URGENTE
+                            </span>
+
+                            <span class="badge bg-secondary">
+                                Trabajo
+                            </span>
+
+                        </div>
+
+                        <small class="d-block">
+                            <i class="bi bi-calendar3"></i>
+                            04/11/2026
+                        </small>
+
+                        <small class="d-block">
+                            <i class="bi bi-clock"></i>
+                            02:30 PM
+                        </small>
 
                     </div>
-
-                    <p>
-                        Leer documento y preparar comentarios.
-                    </p>
-
-                    <div class="d-flex gap-2 mb-2">
-
-                        <span class="badge bg-danger">
-                            URGENTE
-                        </span>
-
-                        <span class="badge bg-secondary">
-                            Trabajo
-                        </span>
-
-                    </div>
-
-                    <small class="d-block">
-                        <i class="bi bi-calendar3"></i>
-                        04/11/2026
-                    </small>
-
-                    <small class="d-block">
-                        <i class="bi bi-clock"></i>
-                        02:30 PM
-                    </small>
 
                 </div>
 
@@ -560,49 +600,53 @@
 
             <div class="col-md-4 mb-3">
 
-                <div class="task-card">
+                <div class="card task-card">
 
-                    <div class="d-flex justify-content-between">
+                    <div class="card-body p-0">
 
-                        <h6>
-                            Comprar mercado
-                        </h6>
+                        <div class="d-flex justify-content-between">
 
-                        <span class="badge bg-primary">
-                            Pendiente
-                        </span>
+                            <h6>
+                                Comprar mercado
+                            </h6>
+
+                            <span class="badge bg-primary">
+                                Pendiente
+                            </span>
+
+                        </div>
+
+                        <p>
+                            Comprar lo necesario para la semana.
+                        </p>
+
+                        <div class="d-flex gap-2 mb-2">
+
+                            <span class="badge bg-success">
+                                Baja
+                            </span>
+
+                            <span class="badge bg-secondary">
+                                Personal
+                            </span>
+
+                        </div>
+
+                        <ul class="task-checklist">
+
+                            <li>☐ Leche</li>
+                            <li>☐ Huevos</li>
+                            <li>☐ Pan</li>
+                            <li>☐ Frutas</li>
+
+                        </ul>
+
+                        <small class="d-block">
+                            <i class="bi bi-calendar3"></i>
+                            06/11/2026
+                        </small>
 
                     </div>
-
-                    <p>
-                        Comprar lo necesario para la semana.
-                    </p>
-
-                    <div class="d-flex gap-2 mb-2">
-
-                        <span class="badge bg-success">
-                            Baja
-                        </span>
-
-                        <span class="badge bg-secondary">
-                            Personal
-                        </span>
-
-                    </div>
-
-                    <ul class="task-checklist">
-
-                        <li>☐ Leche</li>
-                        <li>☐ Huevos</li>
-                        <li>☐ Pan</li>
-                        <li>☐ Frutas</li>
-
-                    </ul>
-
-                    <small class="d-block">
-                        <i class="bi bi-calendar3"></i>
-                        06/11/2026
-                    </small>
 
                 </div>
 
@@ -612,40 +656,44 @@
 
             <div class="col-md-4 mb-3">
 
-                <div class="task-card">
+                <div class="card task-card">
 
-                    <div class="d-flex justify-content-between">
+                    <div class="card-body p-0">
 
-                        <h6>
-                            Planificar las tareas académicas de la semana
-                        </h6>
+                        <div class="d-flex justify-content-between">
 
-                        <span class="badge bg-primary">
-                            Pendiente
-                        </span>
+                            <h6>
+                                Planificar las tareas académicas de la semana
+                            </h6>
+
+                            <span class="badge bg-primary">
+                                Pendiente
+                            </span>
+
+                        </div>
+
+                        <p>
+                            Definir las tareas prioritarias.
+                        </p>
+
+                        <div class="d-flex gap-2 mb-2">
+
+                            <span class="badge bg-warning text-dark">
+                                Alta
+                            </span>
+
+                            <span class="badge bg-info text-dark">
+                                Estudio
+                            </span>
+
+                        </div>
+
+                        <small class="d-block">
+                            <i class="bi bi-calendar3"></i>
+                            07/11/2026
+                        </small>
 
                     </div>
-
-                    <p>
-                        Definir las tareas prioritarias.
-                    </p>
-
-                    <div class="d-flex gap-2 mb-2">
-
-                        <span class="badge bg-warning text-dark">
-                            Alta
-                        </span>
-
-                        <span class="badge bg-info text-dark">
-                            Estudio
-                        </span>
-
-                    </div>
-
-                    <small class="d-block">
-                        <i class="bi bi-calendar3"></i>
-                        07/11/2026
-                    </small>
 
                 </div>
 
@@ -655,40 +703,44 @@
 
             <div class="col-md-4 mb-3">
 
-                <div class="task-card">
+                <div class="card task-card">
 
-                    <div class="d-flex justify-content-between">
+                    <div class="card-body p-0">
 
-                        <h6>
-                            Leer un capítulo del libro de lectura actual.
-                        </h6>
+                        <div class="d-flex justify-content-between">
 
-                        <span class="badge bg-success">
-                            Completada
-                        </span>
+                            <h6>
+                                Leer un capítulo del libro de lectura actual.
+                            </h6>
+
+                            <span class="badge bg-success">
+                                Completada
+                            </span>
+
+                        </div>
+
+                        <p>
+                            Continuar lectura y anotar las notas relevantes.
+                        </p>
+
+                        <div class="d-flex gap-2 mb-2">
+
+                            <span class="badge bg-primary">
+                                Media
+                            </span>
+
+                            <span class="badge bg-info text-dark">
+                                Estudio
+                            </span>
+
+                        </div>
+
+                        <small class="d-block">
+                            <i class="bi bi-calendar3"></i>
+                            08/11/2026
+                        </small>
 
                     </div>
-
-                    <p>
-                        Continuar lectura y anotar las notas relevantes.
-                    </p>
-
-                    <div class="d-flex gap-2 mb-2">
-
-                        <span class="badge bg-primary">
-                            Media
-                        </span>
-
-                        <span class="badge bg-info text-dark">
-                            Estudio
-                        </span>
-
-                    </div>
-
-                    <small class="d-block">
-                        <i class="bi bi-calendar3"></i>
-                        08/11/2026
-                    </small>
 
                 </div>
 
@@ -698,46 +750,51 @@
 
             <div class="col-md-4 mb-3">
 
-                <div class="task-card">
+                <div class="card task-card">
 
-                    <div class="d-flex justify-content-between">
+                    <div class="card-body p-0">
 
-                        <h6>
-                            Diseñar versión móvil de Lunaria
-                        </h6>
+                        <div class="d-flex justify-content-between">
 
-                        <span class="badge bg-success">
-                            Completada
-                        </span>
+                            <h6>
+                                Diseñar versión móvil de Lunaria
+                            </h6>
+
+                            <span class="badge bg-success">
+                                Completada
+                            </span>
+
+                        </div>
+
+                        <p>
+                            Adaptar Lunaria para dispositivos móviles.
+                        </p>
+
+                        <div class="d-flex gap-2 mb-2">
+
+                            <span class="badge bg-warning text-dark">
+                                Alta
+                            </span>
+
+                            <span class="badge bg-secondary">
+                                Trabajo
+                            </span>
+
+                        </div>
+
+                        <small class="d-block">
+                            <i class="bi bi-calendar3"></i>
+                            09/11/2026
+                        </small>
 
                     </div>
-
-                    <p>
-                        Adaptar Lunaria para dispositivos móviles.
-                    </p>
-
-                    <div class="d-flex gap-2 mb-2">
-
-                        <span class="badge bg-warning text-dark">
-                            Alta
-                        </span>
-
-                        <span class="badge bg-secondary">
-                            Trabajo
-                        </span>
-
-                    </div>
-
-                    <small class="d-block">
-                        <i class="bi bi-calendar3"></i>
-                        09/11/2026
-                    </small>
 
                 </div>
 
             </div>
 
         </div>
+
         </div>
 
                 <!-- Técnica de POMODORO -->
@@ -749,7 +806,7 @@
                         <div class="col-lg-8 text-center">
 
                             <h4>
-                                Crónometro
+                                Cronómetro
                             </h4>
 
                             <small>
@@ -764,6 +821,7 @@
                             </div>
 
                             <select
+                            
                                 class="form-select w-auto mx-auto mt-3"
                                 id="sessionSelector">
 
@@ -860,7 +918,7 @@
                 </div>
 
                 <div class="col-md-4 text-end">
-                    Generation Colombia  CH15
+                    Generation Colombia | CH15 | 2026
                 </div>
 
             </div>
@@ -869,12 +927,18 @@
 
     </footer>
 
+    <!--Conexiones con los archivos del proyecto-->
+    
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
 
     <script src="./JS/calendario.js"></script>
+
     <script src="./JS/pomodoro.js"></script>
+
     <script src="./JS/santuariosonoro.js"></script>
+
     <script src="./JS/tareas.js"></script>
+
     <script src="./JS/app.js"></script>
 
 </body>
