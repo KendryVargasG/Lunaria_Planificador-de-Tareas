@@ -11,6 +11,7 @@ Lunaria es una aplicación web de productividad, estudio y bienestar que combina
 
 Link de Figma:
 https://www.figma.com/design/AwtuzcLOQRY7556smybjhQ/Lunaria---Sprint-1?node-id=0-1&t=aPRgmViIzfH2dEZA-1                                                                                                 
+
 Link Tablero de Trello: 
 https://trello.com/invite/b/6ae269faf88d8129137f33f1/ATTI8a553eca9373a720568fcbd601c3bf466323854D/lunaria-planificador-de-tareas 
 
