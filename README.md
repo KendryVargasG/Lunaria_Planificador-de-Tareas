@@ -1,5 +1,5 @@
 # Lunaria_Planificador-de-Tareas
-Generation Colombia
+Generation Colombia | CH15 | 2026
 
 Trabajo individual: Planificador de Tareas Web.
 
