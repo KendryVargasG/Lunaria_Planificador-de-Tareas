@@ -303,31 +303,204 @@ a{
 
 .task-card{
 
-    background:white;
-    border:1px solid #E2EBE3;
-    border-radius:15px;
-    padding:15px;
-    transition:.3s;
-    height:100%;
+ background:var(--blanco);
+ border:1px solid var(--borde);
+ border-radius:18px;
+ padding:18px;
+ height:100%;
+
+ box-shadow:0 4px 15px rgba(53,83,68,0.04);
+
+ transition:
+ transform 0.3s ease,
+ box-shadow 0.3s ease,
+ border-color 0.3s ease;
 
 }
+
 
 .task-card:hover{
 
-    transform:translateY(-4px);
+ transform:translateY(-4px);
+
+ box-shadow:0 10px 25px rgba(53,83,68,0.09);
+
+ border-color:var(--verde-secundario);
 
 }
+
 
 .task-card h6{
 
-    font-weight:600;
+ color:var(--texto);
+ font-size:15px;
+ font-weight:600;
+ line-height:1.5;
 
 }
 
+
 .task-card p{
 
-    font-size:13px;
-    margin-bottom:0;
+ color:var(--texto-claro);
+ font-size:13px;
+ line-height:1.6;
+ margin-bottom:12px;
+
+}
+
+
+.task-card small{
+
+ color:var(--texto-claro);
+ font-size:12px;
+ margin-top:5px;
+
+}
+
+
+/* Estados de las Tareas */
+
+.task-card .badge{
+
+ border-radius:20px;
+ padding:7px 11px;
+ font-size:11px;
+ font-weight:600;
+
+}
+
+
+/* Pendiente */
+
+.task-card .badge.bg-primary{
+
+ background:#F0E7FA !important;
+ color:#73558D !important;
+
+}
+
+
+/* En Progreso */
+
+.task-card .badge.bg-warning{
+
+ background:#E3EFE5 !important;
+ color:#4E7A5F !important;
+
+}
+
+
+/* Completada */
+
+.task-card .badge.bg-success{
+
+ background:#DDEBDD !important;
+ color:#355344 !important;
+
+}
+
+
+/* Tareas Completadas */
+
+.task-card.border-success{
+
+ border:1px solid var(--verde-secundario) !important;
+
+}
+
+
+.task-card.bg-success-subtle{
+
+ background:#F3F8F3 !important;
+
+}
+
+
+.task-card .text-decoration-line-through{
+
+ color:var(--texto-claro);
+ opacity:0.75;
+
+}
+
+
+/* Botones de las Tareas */
+
+.task-card .done-button{
+
+ background:var(--verde-claro);
+ border:1px solid var(--verde-suave);
+ color:var(--verde-principal);
+
+ border-radius:20px;
+ padding:7px 12px;
+
+ font-size:12px;
+ font-weight:600;
+
+ transition:0.3s;
+
+}
+
+
+.task-card .done-button:hover{
+
+ background:var(--verde-principal);
+ color:var(--blanco);
+ border-color:var(--verde-principal);
+
+}
+
+
+/* Eliminar Tareas */
+
+.task-card .delete-button{
+
+ background:#FBEDEF;
+ border:1px solid #F0D5DC;
+ color:#A45F70;
+
+ border-radius:20px;
+ padding:7px 12px;
+
+ font-size:12px;
+ font-weight:600;
+
+ transition:0.3s;
+
+}
+
+
+.task-card .delete-button:hover{
+
+ background:#A45F70;
+ color:var(--blanco);
+ border-color:#A45F70;
+
+}
+
+
+/* Checklist de las Tareas */
+
+.task-checklist{
+
+ background:#F7F9F5;
+ border-radius:12px;
+
+ padding:12px 15px;
+ margin:12px 0;
+
+ list-style:none;
+
+}
+
+
+.task-checklist li{
+
+ color:var(--texto);
+ font-size:12px;
+ line-height:1.8;
 
 }
 
@@ -490,5 +663,107 @@ a{
         text-align:center;
 
     }
+
+}
+
+/* Formulario de Tareas */
+
+/* Validación del Formulario */
+
+.form-control.is-invalid,
+.form-select.is-invalid{
+
+ border:2px solid #DC3545;
+ background-color:#FFF5F5;
+
+}
+
+
+.form-control.is-invalid:focus,
+.form-select.is-invalid:focus{
+
+ border-color:#DC3545;
+ box-shadow:0 0 0 0.2rem rgba(220,53,69,0.15);
+
+}
+
+
+.invalid-feedback{
+
+ color:#DC3545;
+ font-size:12px;
+ margin-top:-10px;
+ margin-bottom:12px;
+
+}
+
+/* Estados y prioridades de las Tareas */
+
+/* Estado Pendiente */
+
+.task-card .lunaria-pending{
+
+ background:#F0E7FA;
+ color:#73558D;
+
+}
+
+
+/* Estado En Progreso */
+
+.task-card .lunaria-progress{
+
+ background:#E3EFE5;
+ color:#4E7A5F;
+
+}
+
+
+/* Estado Completada */
+
+.task-card .lunaria-completed{
+
+ background:#DDEBDD;
+ color:#355344;
+
+}
+
+
+/* Prioridad Urgente */
+
+.task-card .lunaria-urgent{
+
+ background:#F6DFE5;
+ color:#965367;
+
+}
+
+
+/* Prioridad Alta */
+
+.task-card .lunaria-high{
+
+ background:#F9E9DE;
+ color:#93654A;
+
+}
+
+
+/* Prioridad Media */
+
+.task-card .lunaria-medium{
+
+ background:#EDE5F7;
+ color:#755B92;
+
+}
+
+
+/* Prioridad Baja */
+
+.task-card .lunaria-low{
+
+ background:#E4F1E7;
+ color:#4E7A5F;
 
 }
