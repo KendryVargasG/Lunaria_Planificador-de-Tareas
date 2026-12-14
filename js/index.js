@@ -1,5 +1,7 @@
 const taskManager = new TaskManager();
 
+console.log(taskManager.tasks);
+
 
 // Elementos del Formulario
 

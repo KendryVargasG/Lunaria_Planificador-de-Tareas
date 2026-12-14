@@ -30,17 +30,17 @@ function createTaskHtml(task) {
     const completed = task.status === "COMPLETADA";
 
     const statusLabels = {
-    PORHACER: ["Pendiente", "lunaria-pending"],
-    ENPROGRESO: ["En progreso", "lunaria-progress"],
-    COMPLETADA: ["Completada", "lunaria-completed"]
-};
+        PORHACER: ["Pendiente", "lunaria-pending"],
+        ENPROGRESO: ["En progreso", "lunaria-progress"],
+        COMPLETADA: ["Completada", "lunaria-completed"]
+    };
 
- const priorityColors = {
-    URGENTE: "lunaria-urgent",
-    Alta: "lunaria-high",
-    Media: "lunaria-medium",
-    Baja: "lunaria-low"
-}; 
+    const priorityColors = {
+        URGENTE: "lunaria-urgent",
+        Alta: "lunaria-high",
+        Media: "lunaria-medium",
+        Baja: "lunaria-low"
+    };
     const [label, color] = statusLabels[task.status] || statusLabels.PORHACER;
 
     const priority = task.priority
@@ -145,7 +145,7 @@ class TaskManager {
             name: name,
             description: description,
             dueDate: dueDate,
-            status: validStatuses.includes(status) ? status : "PORHACER", // Nota: Toda tarea nueva inicia pendiente desde el formulario
+            status: validStatuses.includes(status) ? status : "PORHACER", // Nota: Si el estado no es válido, queda como  pendiente.
             category: category,
             priority: priority,
             time: time,
@@ -278,10 +278,15 @@ class TaskManager {
     // Eliminar tareas
 
     deleteTask(taskId) {
+        const newTasks = [];
 
-        this.tasks = this.tasks.filter(
-            task => task.id !== taskId
-        );
+        for (let task of this.tasks) {
+            if (task.id !== taskId) {
+                newTasks.push(task);
+            }
+        }
+
+        this.tasks = newTasks;
     }
 
 }
